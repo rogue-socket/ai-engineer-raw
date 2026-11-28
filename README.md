@@ -60,7 +60,7 @@ Pick a category above based on what you need right now, then browse by title or 
 - [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic](Rethinking%20Claude%20Code%20Best%20Practices%20%E2%80%94%20Lydia%20Hallie%2C%20Anthropic.md)
 - [The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent](The%20Sweet%20Side%20of%20the%20Bitter%20Lesson%20%E2%80%94%20Thariq%20Shihipar%2C%20Independent.md)
 
-### AI Engineering (32)
+### AI Engineering (33)
 
 - [1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic](1%2C000%20Claude%20Agents%20Formalized%20Fermat%27s%20Last%20Theorem%20%E2%80%94%20Lance%20Martin%2C%20Anthropic.md)
 - [12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory](12%20Rules%20for%20a%20Software%20Factory%20That%20Doesn%27t%20Ship%20Slop%20%E2%80%94%20Dex%20Horthy%2C%20Factory.md)
@@ -78,6 +78,7 @@ Pick a category above based on what you need right now, then browse by title or 
 - [Engineering AI Discover — Netflix Technology Blog](Engineering%20AI%20Discover%20%E2%80%94%20Netflix%20Technology%20Blog.md)
 - [Every Company Is Building Agents That Can't Work Together - Justin Schroeder, Standard Agents](Every%20Company%20Is%20Building%20Agents%20That%20Can%27t%20Work%20Together%20-%20Justin%20Schroeder%2C%20Standard%20Agents.md)
 - [From Activity to Intent — Pinterest Engineering](From%20Activity%20to%20Intent%20%E2%80%94%20Pinterest%20Engineering.md)
+- [GSD Core Architecture: A Bottom-Up Analysis — OpenGSD, open-gsd/gsd-core](GSD%20Core%20Architecture-%20A%20Bottom-Up%20Analysis%20%E2%80%94%20OpenGSD%2C%20open-gsd-gsd-core.md)
 - [How AI Changes the Role of Applied Scientists — Tilman Drerup, Instacart](How%20AI%20Changes%20the%20Role%20of%20Applied%20Scientists%20%E2%80%94%20Tilman%20Drerup%2C%20Instacart.md)
 - [How Swiggy Uses SLMs to Improve Search — Gaurav Sen, AI Engg](How%20Swiggy%20Uses%20SLMs%20to%20Improve%20Search%20%E2%80%94%20Gaurav%20Sen%2C%20AI%20Engg.md)
 - [How Uber Evals 1 Million Agent Skill Invocations a Month — Andrew Mager, Jason Varbedain, Uday Kiran Medisetty, Uber](How%20Uber%20Evals%201%20Million%20Agent%20Skill%20Invocations%20a%20Month%20%E2%80%94%20Andrew%20Mager%2C%20Jason%20Varbedain%2C%20Uday%20Kiran%20Medisetty%2C%20Uber.md)
