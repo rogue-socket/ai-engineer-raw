@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **Agentic Code Quality** (`[https://addyosmani.com/blog/agentic-code-quality/](https://addyosmani.com/blog/agentic-code-quality/)`), written by **Addy Osmani**, published on **2026-08-08** on addyosmani.com (originally on his Substack), focusing on harnesses/scaffolding, verification/quality gates, and engineering setups for keeping agent-generated code production-ready at volume.
 
 ### High-Level Overview

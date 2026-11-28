@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean** (`[https://youtu.be/K5_ST-kMrvY](https://youtu.be/K5_ST-kMrvY)`), published on **2026-11-28** by **AI Engineer** (~15m 45s), focusing on engineering setups, evaluation/rollout rigor, harnesses/guardrails, and how teams can use AI (and when to avoid LLMs) for bounded, production decision problems.
 
 ### High-Level Overview

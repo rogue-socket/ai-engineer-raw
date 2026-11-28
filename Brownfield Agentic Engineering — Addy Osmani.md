@@ -1,3 +1,5 @@
+**Category:** Developer Guide — practical, day-to-day guidance for using coding agents like Claude Code, Codex, or Cursor.
+
 Here is a detailed breakdown of **Brownfield Agentic Engineering** (`[https://addyosmani.com/blog/brownfield-agentic-engineering/](https://addyosmani.com/blog/brownfield-agentic-engineering/)`), written by **Addy Osmani**, published on **2026-09-14** on addyosmani.com, focusing on engineering setups, harnesses/scaffolding, verification, and migration practice for running coding agents against old, legacy ("brownfield") codebases.
 
 ### High-Level Overview

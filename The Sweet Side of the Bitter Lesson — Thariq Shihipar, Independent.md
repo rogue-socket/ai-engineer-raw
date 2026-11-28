@@ -1,3 +1,5 @@
+**Category:** Developer Guide — practical, day-to-day guidance for using coding agents like Claude Code, Codex, or Cursor.
+
 Here is a detailed breakdown of **Thariq Shihipar’s** talk _The Sweet Side of the Bitter Lesson_ (`[http://www.youtube.com/watch?v=xRJMiaUoD_8](http://www.youtube.com/watch?v=xRJMiaUoD_8)`), focusing specifically on Claude Code, coding agents, engineering setups, prompting, harnesses/scaffolding, new-age developers, and how to use AI effectively for coding.
 
   

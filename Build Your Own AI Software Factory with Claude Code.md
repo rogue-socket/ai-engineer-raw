@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **Build Your Own AI Software Factory with Claude Code** (`[http://www.youtube.com/watch?v=ctoaIC4LHmI](http://www.youtube.com/watch?v=ctoaIC4LHmI)`), published on **2026-10-07** by **ZazenCodes** (28m 02s), focusing on coding agents, engineering setups, prompting/specs/harnesses/scaffolding, new-age developers, and how to use AI for coding.
 
   

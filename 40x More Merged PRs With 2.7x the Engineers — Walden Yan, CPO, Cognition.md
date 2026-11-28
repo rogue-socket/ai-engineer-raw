@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **40x More Merged PRs With 2.7x the Engineers — Walden Yan, CPO, Cognition** (`[http://www.youtube.com/watch?v=U92J5mCDLMc](http://www.youtube.com/watch?v=U92J5mCDLMc)`), published on **2026-11-18** by **AI Engineer** (14m 08s), with focus on coding agents, engineering setups, prompting/goal-setting, harnesses/scaffolding, new-age developers, and how to use AI for coding.
 
   

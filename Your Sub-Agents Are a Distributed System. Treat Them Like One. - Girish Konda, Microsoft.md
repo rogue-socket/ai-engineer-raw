@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **Your Sub-Agents Are a Distributed System. Treat Them Like One. — Girish Konda, Microsoft** (`[http://www.youtube.com/watch?v=DxP5aW4VknQ](http://www.youtube.com/watch?v=DxP5aW4VknQ)`), published on **2026-11-10** by **AI Engineer** (23m 01s), focusing on coding agents, engineering setups, prompting/rules, harnesses/scaffolding, and how developers use AI for coding.
 
   

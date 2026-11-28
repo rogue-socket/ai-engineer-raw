@@ -1,3 +1,5 @@
+**Category:** Developer Guide — practical, day-to-day guidance for using coding agents like Claude Code, Codex, or Cursor.
+
 Here is a detailed breakdown of the video **Andrej Karpathy: "99% Use AI & LLMs Wrong" (Here’s How He Does It)** (`[http://www.youtube.com/watch?v=7YEHs2SMaVQ](http://www.youtube.com/watch?v=7YEHs2SMaVQ)`), re-uploaded on **2026-10-15** by **hyperfixation on AI | beamnxw** (2h 05m 01s), focusing on coding agents, engineering setups, prompting, harnesses/scaffolding, and how developers use AI for coding.
 
   

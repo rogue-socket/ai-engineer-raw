@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **225,000 Lines of Tests, Written and Merged by Agents — Kush Agrawal, Duolingo** (`[http://www.youtube.com/watch?v=D_4Rn6uLdQM](http://www.youtube.com/watch?v=D_4Rn6uLdQM)`), published on **2026-11-11** by **AI Engineer** (12m 38s), focusing on coding agents, Claude Code, engineering setups, prompting/skills, harnesses/verification scaffolding, and how developers use AI for coding.
 
   

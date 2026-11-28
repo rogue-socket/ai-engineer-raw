@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **Software Factories, Light and Dark** (`[https://addyosmani.com/blog/software-factories/](https://addyosmani.com/blog/software-factories/)`), written by **Addy Osmani**, published on **2026-07-20** on addyosmani.com (originally on his Substack), building on **Dex Horthy's** (HumanLayer) AI Engineer World's Fair talk *"Harness Engineering is not Enough: Why Software Factories Fail,"* focusing on engineering setups, harnesses/scaffolding, verification, and where human judgment belongs as factories scale.
 
 ### High-Level Overview

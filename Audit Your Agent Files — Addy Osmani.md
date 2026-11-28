@@ -1,3 +1,5 @@
+**Category:** Developer Guide — practical, day-to-day guidance for using coding agents like Claude Code, Codex, or Cursor.
+
 Here is a detailed breakdown of **Audit your Agent files** (`[https://addyosmani.com/blog/audit-your-agent-files/](https://addyosmani.com/blog/audit-your-agent-files/)`), written by **Addy Osmani**, published on **2026-08-27** on addyosmani.com, focusing on prompting/skills, `CLAUDE.md`/`AGENTS.md` hygiene, harnesses/scaffolding, and research-backed guidance on what actually helps coding agents.
 
 ### High-Level Overview

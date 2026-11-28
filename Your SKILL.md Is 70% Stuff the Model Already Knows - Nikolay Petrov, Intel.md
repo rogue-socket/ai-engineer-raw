@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **Your SKILL.md Is 70% Stuff the Model Already Knows — Nikolay Petrov, Intel** (`[http://www.youtube.com/watch?v=yzx4IuEh_tU](http://www.youtube.com/watch?v=yzx4IuEh_tU)`), published on **2026-11-11** by **AI Engineer** (14m 01s), focusing on coding agents, skills/prompts, engineering setups, harnesses/scaffolding, and how developers can use AI for coding.
 
   

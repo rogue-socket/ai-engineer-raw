@@ -1,3 +1,5 @@
+**Category:** Developer Guide — practical, day-to-day guidance for using coding agents like Claude Code, Codex, or Cursor.
+
 Here is a detailed breakdown of **Agentic Skill Decay** (`[https://addyosmani.com/blog/agentic-skill-decay/](https://addyosmani.com/blog/agentic-skill-decay/)`), written by **Addy Osmani**, published on **2026-08-31** on addyosmani.com, focusing on new-age developers, prompting/judgment, verification, and how to deliberately keep building expertise while using coding agents aggressively.
 
 ### High-Level Overview

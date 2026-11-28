@@ -1,3 +1,5 @@
+**Category:** Developer Guide — practical, day-to-day guidance for using coding agents like Claude Code, Codex, or Cursor.
+
 Here is a detailed breakdown of **Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic** (`[http://www.youtube.com/watch?v=vlfCjWuv4es](http://www.youtube.com/watch?v=vlfCjWuv4es)`), published on **2026-11-12** by **AI Engineer** (17m 32s), focusing on Claude Code, coding agents, engineering setups, prompting, harnesses/scaffolding, and how developers can work with AI for coding.
 
   

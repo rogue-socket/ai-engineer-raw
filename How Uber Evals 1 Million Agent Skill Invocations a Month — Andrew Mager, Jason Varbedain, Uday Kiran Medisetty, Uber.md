@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **How Uber Evals 1 Million Agent Skill Invocations a Month — Andrew Mager, Jason Varbedain, Uday Kiran Medisetty, Uber** (`[https://www.uber.com/in/en/blog/optimizing-ubers-agent-skills/](https://www.uber.com/in/en/blog/optimizing-ubers-agent-skills/)`), published on **2026-11-24** on Uber's Engineering blog, focusing on engineering setups, prompting/skills, harnesses/scaffolding, and verification/evaluation at enterprise scale.
 
 ### High-Level Overview
