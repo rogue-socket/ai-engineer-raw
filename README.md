@@ -61,7 +61,7 @@ Pick a category above based on what you need right now, then browse by title or 
 - [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic](Rethinking%20Claude%20Code%20Best%20Practices%20%E2%80%94%20Lydia%20Hallie%2C%20Anthropic.md)
 - [The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent](The%20Sweet%20Side%20of%20the%20Bitter%20Lesson%20%E2%80%94%20Thariq%20Shihipar%2C%20Independent.md)
 
-### AI Engineering (32)
+### AI Engineering (33)
 
 - [1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic](1%2C000%20Claude%20Agents%20Formalized%20Fermat%27s%20Last%20Theorem%20%E2%80%94%20Lance%20Martin%2C%20Anthropic.md)
 - [12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory](12%20Rules%20for%20a%20Software%20Factory%20That%20Doesn%27t%20Ship%20Slop%20%E2%80%94%20Dex%20Horthy%2C%20Factory.md)
@@ -88,6 +88,7 @@ Pick a category above based on what you need right now, then browse by title or 
 - [Introducing Search for Agents — Celso Martinho, Gabriel Massadas, Nelson Duarte, Cloudflare](Introducing%20Search%20for%20Agents%20%E2%80%94%20Celso%20Martinho%2C%20Gabriel%20Massadas%2C%20Nelson%20Duarte%2C%20Cloudflare.md)
 - [Learning New Skills Without Forgetting - Self-Distillation vs GRPO — Chaitanya Ahuja, Sebastian Zuba, DoorDash](Learning%20New%20Skills%20Without%20Forgetting%20-%20Self-Distillation%20vs%20GRPO%20%E2%80%94%20Chaitanya%20Ahuja%2C%20Sebastian%20Zuba%2C%20DoorDash.md)
 - [Loop Engineering — Addy Osmani](Loop%20Engineering%20%E2%80%94%20Addy%20Osmani.md)
+- [Pstack Architecture: A Bottom-Up Analysis — Lauren Tan, cursor-plugins](Pstack%20Architecture-%20A%20Bottom-Up%20Analysis%20%E2%80%94%20Lauren%20Tan%2C%20cursor-plugins.md)
 - [Software Factories, Light and Dark — Addy Osmani](Software%20Factories%2C%20Light%20and%20Dark%20%E2%80%94%20Addy%20Osmani.md)
 - [Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean](Stop%20Paying%20LLM%20Prices%20for%20Yes-or-No%20Answers%20%E2%80%94%20Chinmay%20Goyal%2C%20Glean.md)
 - [The New Software Lifecycle — Addy Osmani](The%20New%20Software%20Lifecycle%20%E2%80%94%20Addy%20Osmani.md)
