@@ -68,6 +68,7 @@ Pick a category above based on what you need right now, then browse by title or 
 - [225,000 Lines of Tests, Written and Merged by Agents - Kush Agrawal, Duolingo](225%2C000%20Lines%20of%20Tests%2C%20Written%20and%20Merged%20by%20Agents%20-%20Kush%20Agrawal%2C%20Duolingo.md)
 - [40x More Merged PRs With 2.7x the Engineers — Walden Yan, CPO, Cognition](40x%20More%20Merged%20PRs%20With%202.7x%20the%20Engineers%20%E2%80%94%20Walden%20Yan%2C%20CPO%2C%20Cognition.md)
 - [Advancing Generative Recommendation Inference — Spotify Engineering and NVIDIA Engineering](Advancing%20Generative%20Recommendation%20Inference%20%E2%80%94%20Spotify%20Engineering%20and%20NVIDIA%20Engineering.md)
+- [Agent Skills Architecture: A Bottom-Up Analysis — Addy Osmani, agent-skills](Agent%20Skills%20Architecture-%20A%20Bottom-Up%20Analysis%20%E2%80%94%20Addy%20Osmani%2C%20agent-skills.md)
 - [Agentic Code Quality — Addy Osmani](Agentic%20Code%20Quality%20%E2%80%94%20Addy%20Osmani.md)
 - [Agentic Code Review (AI Engineering) — Addy Osmani](Agentic%20Code%20Review%20%28AI%20Engineering%29%20%E2%80%94%20Addy%20Osmani.md)
 - [All Code Is Slop (Except Mine) (AI Engineering) — Lauren Tan, SpaceXSI](All%20Code%20Is%20Slop%20%28Except%20Mine%29%20%28AI%20Engineering%29%20%E2%80%94%20Lauren%20Tan%2C%20SpaceXSI.md)
