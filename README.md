@@ -42,7 +42,7 @@ Pick a category above based on what you need right now, then browse by title or 
 
 ## Index
 
-### Developer Guide (15)
+### Developer Guide (16)
 
 - [Agentic Code Review (Developer Guide) — Addy Osmani](Agentic%20Code%20Review%20%28Developer%20Guide%29%20%E2%80%94%20Addy%20Osmani.md)
 - [Agentic Skill Decay — Addy Osmani](Agentic%20Skill%20Decay%20%E2%80%94%20Addy%20Osmani.md)
@@ -56,6 +56,7 @@ Pick a category above based on what you need right now, then browse by title or 
 - [Human Judgment Doesn't Leave the Software Factory. It Relocates. (Developer Guide) — Addy Osmani](Human%20Judgment%20Doesn%27t%20Leave%20the%20Software%20Factory.%20It%20Relocates.%20%28Developer%20Guide%29%20%E2%80%94%20Addy%20Osmani.md)
 - [New Ways of Working with Codex — Dominik Kundel & Charlie Guo, OpenAI](New%20Ways%20of%20Working%20with%20Codex%20%E2%80%94%20Dominik%20Kundel%20%26%20Charlie%20Guo%2C%20OpenAI.md)
 - [Pocock vs Pstack vs Osmani Which Skill Pack Wins?](Pocock%20vs%20Pstack%20vs%20Osmani%20Which%20Skill%20Pack%20Wins%3F.md)
+- [Pstack: How a Cursor Engineer Ships Code With AI — Eric Tech](Pstack-%20How%20a%20Cursor%20Engineer%20Ships%20Code%20With%20AI%20%E2%80%94%20Eric%20Tech.md)
 - [Practical Loop Engineering — Addy Osmani](Practical%20Loop%20Engineering%20%E2%80%94%20Addy%20Osmani.md)
 - [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic](Rethinking%20Claude%20Code%20Best%20Practices%20%E2%80%94%20Lydia%20Hallie%2C%20Anthropic.md)
 - [The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent](The%20Sweet%20Side%20of%20the%20Bitter%20Lesson%20%E2%80%94%20Thariq%20Shihipar%2C%20Independent.md)
