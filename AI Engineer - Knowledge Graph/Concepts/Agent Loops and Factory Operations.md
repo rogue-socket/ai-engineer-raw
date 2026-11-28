@@ -1,0 +1,38 @@
+---
+type: concept
+status: active
+---
+# Agent Loops and Factory Operations
+
+## Core idea
+
+Loops repeatedly gather context, act, check outcomes, and stop or escalate; harnesses supply the environment and gates, and factories coordinate multiple loops.
+
+## Implications and trade-offs
+
+Give each loop a measurable objective, a stopping condition, a verification budget, and bounded authority. Back pressure must keep up with work intake.
+
+## Related concepts
+
+- [[AI Engineer - Knowledge Graph/Concepts/Skill Pack Architecture and Orchestration|Skill Pack Architecture and Orchestration]]
+- [[AI Engineer - Knowledge Graph/Concepts/Agentic Software Factory|Agentic Software Factory]]
+- [[AI Engineer - Knowledge Graph/Concepts/Agent Harnesses and Runtime|Agent Harnesses and Runtime]]
+- [[AI Engineer - Knowledge Graph/Concepts/Verification and Guardrails|Verification and Guardrails]]
+- [[AI Engineer - Knowledge Graph/Concepts/Multi-Agent Reliability|Multi-Agent Reliability]]
+- [[AI Engineer - Knowledge Graph/Concepts/Code Review and Comprehension Debt|Code Review and Comprehension Debt]]
+
+## Sources by category
+
+### AI Engineering
+
+- [[AI Engineer - Structured/GSD Core Architecture- A Bottom-Up Analysis — OpenGSD, open-gsd-gsd-core|GSD Core architecture]] implements a five-phase delivery loop with explicit artifacts and dependency-aware execution waves.
+- [[AI Engineer - Structured/Human Judgment Doesn't Leave the Software Factory. It Relocates. (AI Engineering) — Addy Osmani|Human Judgment Doesn't Leave the Software Factory. It Relocates. (AI Engineering) — Addy Osmani]]
+- [[AI Engineer - Structured/Software Factories, Light and Dark — Addy Osmani|Software Factories, Light and Dark — Addy Osmani]]
+- [[AI Engineer - Structured/The New Software Lifecycle — Addy Osmani|The New Software Lifecycle — Addy Osmani]]
+- [[AI Engineer - Structured/Agentic Code Quality — Addy Osmani|Agentic Code Quality — Addy Osmani]]
+- [[AI Engineer - Structured/Loop Engineering — Addy Osmani|Loop Engineering — Addy Osmani]]
+
+### Developer Guide
+
+- [[AI Engineer - Structured/Human Judgment Doesn't Leave the Software Factory. It Relocates. (Developer Guide) — Addy Osmani|Human Judgment Doesn't Leave the Software Factory. It Relocates. (Developer Guide) — Addy Osmani]]
+- [[AI Engineer - Structured/Practical Loop Engineering — Addy Osmani|Practical Loop Engineering — Addy Osmani]]
