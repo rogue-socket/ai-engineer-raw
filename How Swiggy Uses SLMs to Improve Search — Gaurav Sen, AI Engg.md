@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **How Swiggy Uses SLMs to Improve Search — AI Engineering Case Study #2** (`[https://aiengg.dev/blog/how-swiggy-is-using-slms-to-improve-search](https://aiengg.dev/blog/how-swiggy-is-using-slms-to-improve-search)`), written by **Gaurav Sen**, published on **2026-11-24** (updated 2026-11-27) on **aiengg.dev**, focusing on small language models, embedding-based search, two-stage fine-tuning pipelines, and rigorous offline evaluation methodology—synthesized from Swiggy's own published engineering work (cited in full at the end of the article).
 
 ### High-Level Overview

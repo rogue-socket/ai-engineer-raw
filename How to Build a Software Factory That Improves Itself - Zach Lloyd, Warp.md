@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **How to Build a Software Factory That Improves Itself - Zach Lloyd, Warp** (`[http://www.youtube.com/watch?v=nKjPBAw_N_0](http://www.youtube.com/watch?v=nKjPBAw_N_0)`), published on **2026-11-09** by **AI Engineer** (22m 01s), focusing on coding agents, engineering setups, prompting/specs/harnesses/scaffolding, new-age developers, and how to use AI for coding.
 
   

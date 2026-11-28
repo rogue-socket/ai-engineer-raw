@@ -1,3 +1,5 @@
+**Category:** Developer Guide — practical, day-to-day guidance for using coding agents like Claude Code, Codex, or Cursor.
+
 Here is a detailed breakdown of **New Ways of Working with Codex — Dominik Kundel & Charlie Guo, OpenAI** (`[http://www.youtube.com/watch?v=IPh9YsWvDQk](http://www.youtube.com/watch?v=IPh9YsWvDQk)`), published on **2026-11-17** by **AI Engineer** (58m 03s), focusing on coding agents, engineering setups, prompting, harnesses/scaffolding, and how developers can work with AI for coding.
 
   

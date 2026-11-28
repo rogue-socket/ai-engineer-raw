@@ -1,3 +1,5 @@
+**Category:** Developer Guide — practical, day-to-day guidance for using coding agents like Claude Code, Codex, or Cursor.
+
 Here is a detailed breakdown of **Pocock vs Pstack vs Osmani: Which Skill Pack Wins?** (`[http://www.youtube.com/watch?v=sU9MW8Ycq2M](http://www.youtube.com/watch?v=sU9MW8Ycq2M)`), published on **2026-10-07** by **Rob Shocks - Switch Dimension** (12m 54s), focusing on coding agents, engineering setups, prompting/skills/harnesses/scaffolding, and how developers use AI for coding.
 
   

@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **Why Agentic Systems Need Ontologies — Frank Coyle, UC Berkeley** (`[http://www.youtube.com/watch?v=Sir59K8ZDPU](http://www.youtube.com/watch?v=Sir59K8ZDPU)`), published on **2026-07-23** by **AI Engineer** (21m 18s), focusing on coding agents, engineering setups, harnesses/scaffolding, and how developers use AI for coding.
 
   

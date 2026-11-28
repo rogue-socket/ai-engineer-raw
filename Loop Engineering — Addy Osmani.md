@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **Loop Engineering** (`[https://addyosmani.com/blog/loop-engineering/](https://addyosmani.com/blog/loop-engineering/)`), written by **Addy Osmani**, published on **2026-06-07** on addyosmani.com, focusing on Claude Code, Codex, harnesses/scaffolding, and the primitives needed to build autonomous agent loops.
 
 ### High-Level Overview

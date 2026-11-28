@@ -1,3 +1,5 @@
+**Category:** Developer Guide — practical, day-to-day guidance for using coding agents like Claude Code, Codex, or Cursor.
+
 Here is a detailed breakdown of **Full Walkthrough: Workflow for AI Coding — Matt Pocock** (`[http://www.youtube.com/watch?v=-QFHIoCo-Ko](http://www.youtube.com/watch?v=-QFHIoCo-Ko)`), published on **2026-04-24** by **AI Engineer** (1h 36m 30s), focusing on coding agents, engineering setups, prompting/specs/harnesses/scaffolding, new-age developers, and how to use AI for coding.
 
   

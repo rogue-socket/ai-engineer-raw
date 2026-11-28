@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **Every Company Is Building Agents That Can't Work Together — Justin Schroeder, Standard Agents** (`[http://www.youtube.com/watch?v=3Krz7Rdd4JI](http://www.youtube.com/watch?v=3Krz7Rdd4JI)`), published on **2026-11-10** by **AI Engineer** (34m 49s), focusing on coding agents, engineering setups, harnesses/scaffolding, and how developers use AI for coding.
 
   

@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **Thinner Agents on a Smarter Substrate: The Ontology-based Semantic Layer — Emil Eifrem, Neo4j** (`[http://www.youtube.com/watch?v=VGN22pPpb-8](http://www.youtube.com/watch?v=VGN22pPpb-8)`), published on **2026-07-22** by **AI Engineer** (11m 06s), focusing on coding agents, engineering setups, prompting/specs/harnesses/scaffolding, and how developers build and scale AI agents.
 
   

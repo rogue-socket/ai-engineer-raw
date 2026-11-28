@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory** (`[http://www.youtube.com/watch?v=-NFMsM2y0Vk](http://www.youtube.com/watch?v=-NFMsM2y0Vk)`), published on **2026-11-23** by **AI Engineer** (20m 24s), focusing on coding agents, engineering setups, prompting/specs/harnesses/scaffolding, new-age developers, and how to use AI for coding.
 
   

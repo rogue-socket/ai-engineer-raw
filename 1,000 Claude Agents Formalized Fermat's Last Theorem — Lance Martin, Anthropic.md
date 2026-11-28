@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic** (`[https://youtu.be/wrfbI5eyLAI](https://youtu.be/wrfbI5eyLAI)`), published on **2026-11-26** by **AI Engineer** (18m 42s), focusing on coding agents, multi-agent orchestration, engineering setups/harnesses, and agent memory.
 
 ### High-Level Overview

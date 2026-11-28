@@ -1,3 +1,5 @@
+**Category:** AI Engineering — how agentic systems, harnesses, models, and evaluation are architected.
+
 Here is a detailed breakdown of **The New Software Lifecycle** (`[https://addyosmani.com/blog/new-sdlc-vibe-coding/](https://addyosmani.com/blog/new-sdlc-vibe-coding/)`), written by **Addy Osmani** (co-authored with **Shubham Saboo** and **Sokratis Kartakis** as a Google whitepaper, *"The New SDLC With Vibe Coding"*), published on **2026-06-16** on addyosmani.com, focusing on harnesses/scaffolding, context engineering, verification, and economics across the AI-era software development lifecycle.
 
 ### High-Level Overview

@@ -1,3 +1,5 @@
+**Category:** Developer Guide — practical, day-to-day guidance for using coding agents like Claude Code, Codex, or Cursor.
+
 Here is a detailed breakdown of **Practical Loop Engineering** (`[https://addyosmani.com/blog/practical-loop-engineering/](https://addyosmani.com/blog/practical-loop-engineering/)`), written by **Addy Osmani**, published on **2026-08-14** on addyosmani.com (originally on his Substack), focusing on Claude Code, prompting/goal-setting, harnesses/scaffolding, and verification for running autonomous agent loops day to day.
 
 ### High-Level Overview
