@@ -32,3 +32,4 @@ Practical guidance for using coding agents in day-to-day development.
 - [[AI Engineer - Structured/Pstack- How a Cursor Engineer Ships Code With AI — Eric Tech|Pstack- How a Cursor Engineer Ships Code With AI — Eric Tech]]
 - [[AI Engineer - Structured/Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic|Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic]]
 - [[AI Engineer - Structured/The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent|The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent]]
+- [[AI Engineer - Structured/Your Codebase Is Not Ready for AI — Matt Pocock|Your Codebase Is Not Ready for AI — Matt Pocock]]

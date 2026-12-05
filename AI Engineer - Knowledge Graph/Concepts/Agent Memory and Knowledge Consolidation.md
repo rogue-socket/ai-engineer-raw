@@ -23,4 +23,6 @@ The Fermat and memory source describes a progression from transcripts to notes t
 
 ### AI Engineering
 
+- [[AI Engineer - Structured/Proactive Agent Engineering — Sydney Runkle, LangChain|Sydney Runkle on proactive-agent memory]] links memory quality to fewer unnecessary interruptions. Seed it from existing context, update it with feedback and outcomes, and periodically consolidate, deduplicate, and retire stale entries.
+
 - [[AI Engineer - Structured/1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic|1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic]]

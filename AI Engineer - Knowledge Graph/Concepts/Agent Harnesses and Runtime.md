@@ -36,6 +36,8 @@ The execution layer that connects a model to context, tools, environment, memory
 
 ## What changes outcomes
 
+[[AI Engineer - Structured/My Last Video About AI Harnesses — Theo Browne, t3.gg|Theo Browne on harnesses]] distinguishes the human interface from the runtime that executes the model’s requests. A model picker can change the runtime as well, so compare capabilities and behavior across the specific model–harness pair.
+
 Osmani reports results from changing the harness while holding the model fixed. Ronacher describes growing capability with a largely stable toolset as models improved. These observations isolate different variables. Use representative tasks to test whether the current bottleneck is the model, the harness, or their interaction.
 
 - [[AI Engineer - Structured/The New Software Lifecycle — Addy Osmani|Osmani on the software lifecycle]]

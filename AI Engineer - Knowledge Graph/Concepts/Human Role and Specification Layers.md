@@ -35,5 +35,7 @@ The human-owned layer of intent, taste, domain judgment, and legible specificati
 
 ## Developer and system examples
 
+- [[AI Engineer - Structured/Your Codebase Is Not Ready for AI — Matt Pocock|Matt Pocock on deep modules]] treats small public interfaces as delegation boundaries. Developers choose what the module guarantees and how it fits the domain, while agents can change internals within that contract.
+
 - [[AI Engineer - Structured/Skills for Real Engineers- A Bottom-Up Analysis — Matt Pocock, mattpocock-skills|Pocock skill-pack architecture]] captures unresolved decisions and dependencies in artifacts that several sessions can use.
 - [[AI Engineer - Structured/Pstack- How a Cursor Engineer Ships Code With AI — Eric Tech|Eric Tech’s developer walkthrough]] uses codebase investigation and competing proposals to support human judgment before implementation.

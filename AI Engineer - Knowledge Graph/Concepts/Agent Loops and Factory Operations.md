@@ -25,6 +25,8 @@ Give each loop a measurable objective, a stopping condition, a verification budg
 
 ### AI Engineering
 
+- [[AI Engineer - Structured/Proactive Agent Engineering — Sydney Runkle, LangChain|Sydney Runkle on proactive agents]] separates a trigger that starts a run from the decision to act, request review, or stay silent. Track useful interruptions and missed opportunities to see whether the loop saves attention.
+
 - [[AI Engineer - Structured/GSD Core Architecture- A Bottom-Up Analysis — OpenGSD, open-gsd-gsd-core|GSD Core architecture]] implements a five-phase delivery loop with explicit artifacts and dependency-aware execution waves.
 - [[AI Engineer - Structured/Human Judgment Doesn't Leave the Software Factory. It Relocates. (AI Engineering) — Addy Osmani|Human Judgment Doesn't Leave the Software Factory. It Relocates. (AI Engineering) — Addy Osmani]]
 - [[AI Engineer - Structured/Software Factories, Light and Dark — Addy Osmani|Software Factories, Light and Dark — Addy Osmani]]

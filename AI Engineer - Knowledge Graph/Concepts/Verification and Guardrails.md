@@ -29,6 +29,8 @@ Controls that turn desired agent behavior into repeatable evidence or enforceabl
 
 ## Evidence
 
+- [[AI Engineer - Structured/Your Codebase Is Not Ready for AI — Matt Pocock|Matt Pocock on deep modules]] puts fast checks at public interfaces so a fresh agent can verify observable behavior without reconstructing the entire implementation.
+
 - [[AI Engineer - Structured/All Code Is Slop (Except Mine) (AI Engineering) — Lauren Tan, SpaceXSI|Lauren Tan, AI Engineering]] prioritizes deterministic architecture and verification over rules files.
 - [[AI Engineer - Structured/225,000 Lines of Tests, Written and Merged by Agents - Kush Agrawal, Duolingo|Duolingo]] uses PR-scoped change checks, automated review, and a judge agent.
 - [[AI Engineer - Structured/Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic|Anthropic]] uses hooks, CI autofix, and risk-tiered review.

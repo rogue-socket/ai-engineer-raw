@@ -45,6 +45,8 @@ Architecture and engineering of AI systems, models, harnesses, infrastructure, a
 - [[AI Engineer - Structured/Introducing Search for Agents — Celso Martinho, Gabriel Massadas, Nelson Duarte, Cloudflare|Introducing Search for Agents — Celso Martinho, Gabriel Massadas, Nelson Duarte, Cloudflare]]
 - [[AI Engineer - Structured/Learning New Skills Without Forgetting - Self-Distillation vs GRPO — Chaitanya Ahuja, Sebastian Zuba, DoorDash|Learning New Skills Without Forgetting - Self-Distillation vs GRPO — Chaitanya Ahuja, Sebastian Zuba, DoorDash]]
 - [[AI Engineer - Structured/Loop Engineering — Addy Osmani|Loop Engineering — Addy Osmani]]
+- [[AI Engineer - Structured/My Last Video About AI Harnesses — Theo Browne, t3.gg|My Last Video About AI Harnesses — Theo Browne, t3.gg]]
+- [[AI Engineer - Structured/Proactive Agent Engineering — Sydney Runkle, LangChain|Proactive Agent Engineering — Sydney Runkle, LangChain]]
 - [[AI Engineer - Structured/Pstack Architecture- A Bottom-Up Analysis — Lauren Tan, cursor-plugins|Pstack Architecture- A Bottom-Up Analysis — Lauren Tan, cursor-plugins]]
 - [[AI Engineer - Structured/Skills for Real Engineers- A Bottom-Up Analysis — Matt Pocock, mattpocock-skills|Skills for Real Engineers- A Bottom-Up Analysis — Matt Pocock, mattpocock-skills]]
 - [[AI Engineer - Structured/Software Factories, Light and Dark — Addy Osmani|Software Factories, Light and Dark — Addy Osmani]]

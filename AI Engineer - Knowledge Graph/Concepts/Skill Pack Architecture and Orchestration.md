@@ -28,6 +28,8 @@ Skill packs organize reusable instructions, route decisions, coordinate workers,
 
 ## Choosing what to borrow
 
+[[AI Engineer - Structured/My Last Video About AI Harnesses — Theo Browne, t3.gg|Theo Browne’s cross-runtime example]] shows why portability also depends on configuration. A shared front end can switch runtimes while a skill remains installed for only one of them. Check discovery, tool access, and permission behavior in each runtime you support.
+
 The design trade-off is how much structure a team needs across sessions. A small set of skills can cover recurring local tasks. A workflow that spans multiple workers or days also needs shared state, ownership, and explicit gates. For repeated failures, identify whether the problem is loading the wrong instruction, losing state during a handoff, or accepting insufficient evidence. Each calls for a different fix.
 
 ## Related concepts
