@@ -1,0 +1,37 @@
+---
+type: kg-entity
+kg_id: agentic-software-factory
+entity_kind: process
+aliases: ["Agentic software factory"]
+tags: ["kg/process", "topic/software-factories"]
+---
+# Agentic software factory
+
+Operational system that coordinates agent-assisted implementation, verification, review and feedback over ongoing work.
+
+## Outgoing
+
+- **addresses** [[AI Engineer - Knowledge Graph/Graph/Entities/local-tool-configuration-drift|Local tool configuration drift]] · recommendation · reason = Manual prompting and configuration differences can bottleneck throughput, governability and cost visibility. · [[AI Engineer - Knowledge Graph/Graph/Sources/lloyd-warp-software-factory-2026#^a-44ab8db5e695|How to Build a Software Factory That Improves Itself]]
+- **applies** [[AI Engineer - Knowledge Graph/Graph/Entities/factory-release-review-gate|Factory release review gate]] · definition · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-light-dark-factories#^a-9d538b3a15b7|Software Factories, Light and Dark]]
+- **contains** [[AI Engineer - Knowledge Graph/Graph/Entities/agent-execution-loop|Agent execution loop]] · definition · scope = Many harnessed loops are coordinated under organizational ownership. · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-light-dark-factories#^a-8bd0e3ee70f1|Software Factories, Light and Dark]]
+- **has constraint** [[AI Engineer - Knowledge Graph/Graph/Entities/event-driven-factory-dispatch|Event-driven factory dispatch]] · recommendation · condition = A dedicated factory is justified when the work needs repeatable event-driven dispatch. Stock harness sessions can cover batches with clear specs. · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-human-judgment-systems#^a-bf699419a57c|Human Judgment Doesn't Leave the Software Factory. It Relocates. (AI Engineering)]]
+- **has constraint** [[AI Engineer - Knowledge Graph/Graph/Entities/team-ambition|Team ambition]] · hypothesis · speaker view = In well-functioning agent loops, team ambition can become the bottleneck; cases are organization-specific and highly resourced. · [[AI Engineer - Knowledge Graph/Graph/Sources/yan-cognition-pr-throughput-2026#^a-7540caba28be|40× More Merged PRs With 2.7× the Engineers]]
+- **has part** [[AI Engineer - Knowledge Graph/Graph/Entities/factory-work-queue|Factory work queue]] · definition · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-light-dark-factories#^a-19fb5260125a|Software Factories, Light and Dark]]
+- **modifies** [[AI Engineer - Knowledge Graph/Graph/Entities/software-delivery-lifecycle|Software delivery lifecycle]] · description · scope = Automate appropriate manual execution within existing practices including issues, checks, rollouts and alerts. · [[AI Engineer - Knowledge Graph/Graph/Sources/horthy-factory-rules#^a-8027009be519|12 Rules for a Software Factory That Doesn't Ship Slop]]
+- **produces** [[AI Engineer - Knowledge Graph/Graph/Entities/factory-blocked-notification|Factory blocked-run notification]] · recommendation · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-human-judgment-systems#^a-0cbb182cfa98|Human Judgment Doesn't Leave the Software Factory. It Relocates. (AI Engineering)]]
+- **uses** [[AI Engineer - Knowledge Graph/Graph/Entities/agent-handoff|Agent handoff]] · recommendation · context = Pass task, state, work history, remaining work, and reason for handoff. · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-human-judgment-systems#^a-652dbdbda397|Human Judgment Doesn't Leave the Software Factory. It Relocates. (AI Engineering)]]
+- **uses** [[AI Engineer - Knowledge Graph/Graph/Entities/cognition-bug-to-pr|Cognition bug-to-PR loop]] · illustration · [[AI Engineer - Knowledge Graph/Graph/Sources/yan-cognition-pr-throughput-2026#^a-da61fae56405|40× More Merged PRs With 2.7× the Engineers]]
+- **uses** [[AI Engineer - Knowledge Graph/Graph/Entities/factory-production-feedback|Factory production monitoring feedback]] · description · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-light-dark-factories#^a-39776d52f541|Software Factories, Light and Dark]]
+- **uses** [[AI Engineer - Knowledge Graph/Graph/Entities/factory-steering|Mid-run steering]] · recommendation · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-human-judgment-systems#^a-030e4fb3db22|Human Judgment Doesn't Leave the Software Factory. It Relocates. (AI Engineering)]]
+
+## Incoming
+
+- [[AI Engineer - Knowledge Graph/Graph/Entities/cognition|Cognition]] **performs** this entity · reported · scope = Internal operating model with isolated environments, feedback loops and people retaining judgment. · [[AI Engineer - Knowledge Graph/Graph/Sources/yan-cognition-pr-throughput-2026#^a-5874bf0960e0|40× More Merged PRs With 2.7× the Engineers]]
+- [[AI Engineer - Knowledge Graph/Graph/Entities/dark-software-factory|Dark software factory]] **subtype of** this entity · definition · term origin = Physical lights-out manufacturing. The article gives FANUC and Xiaomi as examples. · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-light-dark-factories#^a-2992f4e306ea|Software Factories, Light and Dark]]
+- [[AI Engineer - Knowledge Graph/Graph/Entities/factory-organization|Factory]] **implements** this entity · reported · stage = Building toward a buyable version as described by Osmani. · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-human-judgment-systems#^a-c4c05caaecfd|Human Judgment Doesn't Leave the Software Factory. It Relocates. (AI Engineering)]]
+- [[AI Engineer - Knowledge Graph/Graph/Entities/light-software-factory|Light software factory]] **subtype of** this entity · definition · [[AI Engineer - Knowledge Graph/Graph/Sources/osmani-light-dark-factories#^a-1b431cf77c7d|Software Factories, Light and Dark]]
+- [[AI Engineer - Knowledge Graph/Graph/Entities/product-engineer-role|Product engineer role]] **uses** this entity · description · [[AI Engineer - Knowledge Graph/Graph/Sources/lloyd-warp-software-factory-2026#^a-1efc3b43c946|How to Build a Software Factory That Improves Itself]]
+- [[AI Engineer - Knowledge Graph/Graph/Entities/shihipar-sweet-lesson-talk|The Sweet Side of the Bitter Lesson]] **uses** this entity · description · scope = Recent harness work aims to make agent execution reliable. · [[AI Engineer - Knowledge Graph/Graph/Sources/shihipar-sweet-bitter-lesson#^a-0206a0b66f04|The Sweet Side of the Bitter Lesson]]
+- [[AI Engineer - Knowledge Graph/Graph/Entities/vertical-product-pod|Vertical product pod]] **uses** this entity · reported · size = Illustratively two to three engineers; own QA, customer feedback, product decisions and delegation. · [[AI Engineer - Knowledge Graph/Graph/Sources/yan-cognition-pr-throughput-2026#^a-cd4dc7550c02|40× More Merged PRs With 2.7× the Engineers]]
+- [[AI Engineer - Knowledge Graph/Graph/Entities/zach-lloyd|Zach Lloyd]] **proposes** this entity · recommendation · [[AI Engineer - Knowledge Graph/Graph/Sources/lloyd-warp-software-factory-2026#^a-ffba8f8b5d8b|How to Build a Software Factory That Improves Itself]]
+- [[AI Engineer - Knowledge Graph/Graph/Entities/zazen-repo-factory|ZazenCodes repository-local factory]] **implements** this entity · description · scope = Automates specification, implementation, review, and routing between deterministic stages. · history = The video traces factory ideas to Bob Beamer in 1968 and later CI/CD. · [[AI Engineer - Knowledge Graph/Graph/Sources/zazencodes-repo-local-factory#^a-417a76106e40|Build Your Own AI Software Factory with Claude Code]]

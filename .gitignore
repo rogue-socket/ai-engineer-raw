@@ -1,0 +1,7 @@
+# Local vault settings and original PDF/page-inventory attachments
+.obsidian/
+AI Engineer - Attachments/
+tmp/
+.DS_Store
+__pycache__/
+*.py[cod]

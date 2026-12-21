@@ -1,0 +1,51 @@
+# Relation vocabulary
+
+- `addresses` · The subject addresses the object problem, task, or requirement.
+- `affiliated_with` · The subject has a documented affiliation with the object organization in the stated context.
+- `applies` · The subject applies the object method or rule.
+- `author_of` · The person authored the work.
+- `benchmarked_against` · A comparison evaluated the subject against the object.
+- `branches_to` · A workflow step can transfer control to the object step under the stated condition.
+- `causes` · The source supports a causal effect of the subject on the object.
+- `collaborates_with` · The subject and object work together on the stated project or task.
+- `compares` · A study or comparison includes the object method, artifact, or condition.
+- `consumes` · The subject uses the object as an input.
+- `contains` · The subject includes the object as content or a member.
+- `contradicts` · The subject conflicts with the object under overlapping conditions.
+- `contributes_to` · The subject is reported to contribute to the object outcome.
+- `depends_on` · The subject relies on the object to work or complete.
+- `enforces` · The subject operationally checks or imposes the object rule.
+- `evaluates` · The subject assesses the object.
+- `exposes` · The subject makes the object available through an interface.
+- `has_constraint` · The object limits or conditions the subject.
+- `has_metric` · The subject measures the object metric.
+- `has_outcome` · The subject yields the object observable outcome.
+- `has_part` · The object is a structural component of the subject.
+- `has_role` · The subject has the object role in the qualified context.
+- `has_step` · The subject process defines the object local step.
+- `has_value` · The subject has the object typed measurement under the stated conditions.
+- `implements` · The subject realizes the object method, contract, or design.
+- `instance_of` · The subject is a particular occurrence or member of the object type.
+- `invokes` · The step or system calls the object operation or agent.
+- `mitigates` · The subject reduces exposure to the object failure or risk.
+- `modifies` · The subject changes the object.
+- `observed_in` · The result or behavior was observed in the object experiment or setting.
+- `optimizes` · The subject seeks to improve the object artifact or objective.
+- `performs` · The actor or system carries out the object work.
+- `precedes` · The object step follows the subject step in the named workflow.
+- `produces` · The subject generates the object output.
+- `proposes` · The subject proposes the object artifact, approach, or change.
+- `publishes` · The organization publishes the object work.
+- `records` · The subject captures the object as retained data.
+- `repeats` · The subject transfers control back to the object local step under the stated condition.
+- `reported_by` · The object actor reports the subject result or claim.
+- `requires` · The object is a stated prerequisite or necessary input of the subject.
+- `runs_in` · The subject executes in the object environment.
+- `scores` · The subject assigns a score to the object.
+- `selects` · The subject chooses the object from available alternatives.
+- `subtype_of` · The subject is a more specific form of the object.
+- `supports` · The subject makes the object capability or practice possible.
+- `triggers` · The subject starts the object work under the stated condition.
+- `uses` · The subject operationally uses the object.
+- `validates` · The subject checks the object against a specified criterion.
+- `warns_about` · The subject advises care about the object failure mode or limitation.
